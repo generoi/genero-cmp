@@ -14,6 +14,7 @@ use GeneroWP\GeneroCmp\Integrations\PixelYourSite;
 use GeneroWP\GeneroCmp\Integrations\Polylang;
 use GeneroWP\GeneroCmp\Integrations\Redirection;
 use GeneroWP\GeneroCmp\Integrations\TiktokForBusiness;
+use GeneroWP\GeneroCmp\Integrations\WooCommerceGoogleAnalytics;
 use GeneroWP\GeneroCmp\Integrations\WpConsentApi;
 use GeneroWP\GeneroCmp\Integrations\WpTiktokFeed;
 use GeneroWP\GeneroCmp\Models\Consent;
@@ -73,6 +74,7 @@ class Plugin
         new WpTiktokFeed($this);
         new ElfsightInstagramFeed($this);
         new PixelYourSite($this);
+        new WooCommerceGoogleAnalytics($this);
     }
 
     public function registerBlockAttributes(array $args): array
