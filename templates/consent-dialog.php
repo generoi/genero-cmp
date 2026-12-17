@@ -34,7 +34,7 @@
                             <?php echo esc_html($consent->label); ?>
                         </label>
 
-                        <i slot="icon" class="fa fa-solid fa-chevron-down"></i>
+                        <svg slot="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2.5 5.5 8 11l5.5-5.5"/></svg>
                         <p><?php echo esc_html($consent->description); ?></p>
                     </gds-cmp-accordion-item>
                 <?php endforeach; ?>
